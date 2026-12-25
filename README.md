@@ -1,4 +1,4 @@
-# ESP32S3-AI小智扩展版
+
 ![封面](https://github.com/XiaoYeJIA10/ESP32S3-PCB-of-AI/blob/main/CoCo%20V1.0%20%E6%8A%96%E9%9F%B3%E5%B0%81%E9%9D%A2.png?raw=true)
 ![封面](https://github.com/XiaoYeJIA10/-ESP32S3-AI-/blob/main/Oshwhub%E5%B0%81%E9%9D%A2.jpg)
 小智AI拓展板，采用2层板绘制，用ESP32S3开发板主控，搭配了oled显示模块、MAX98357放大模块、麦克风模块、8Ω3W喇叭、5伏充放一体模块，还有LED指示灯和自锁开关，组成完整的小智AI
